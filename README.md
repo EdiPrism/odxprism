@@ -1,8 +1,9 @@
 # OdxPrism ODX UDS Viewer — Offline ASAM ODX 2.2.0, PDX & ISO 14229 UDS Workbench for JetBrains IDEs
 
+[![JetBrains Marketplace](https://img.shields.io/badge/JetBrains_Marketplace-OdxPrism_%2337168-087CFA)](https://plugins.jetbrains.com/plugin/37168-odxprism-odx-uds-viewer)
 [![Portal](https://img.shields.io/badge/Docs_%26_Reference-ediprism.github.io%2Fodx%2F-D97706)](https://ediprism.github.io/odx/)
 [![Execution](https://img.shields.io/badge/Execution-100%25_Offline_%26_Air--Gapped-10B981)](https://ediprism.github.io/privacy.html)
-[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(CLion_%2F_PyCharm_%2F_IDEA_%2F_Rider)-087CFA)](https://plugins.jetbrains.com/vendor/21745)
+[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(CLion_%2F_PyCharm_%2F_IDEA_%2F_Rider)-087CFA)](https://plugins.jetbrains.com/plugin/37168-odxprism-odx-uds-viewer)
 
 **Deterministic, 100% offline / air-gapped automotive ECU diagnostics workbench for `ASAM ODX 2.2.0 / ISO 22901-1` (`.odx`, `.odx-d`, `.odx-c`, `.odx-cs`, `.odx-e`, `.odx-f`, `.odx-fd`, `.odx-m`, `.odx-v`), compressed `PDX` ZIP containers (`.pdx`), and `ISO 14229 UDS` hex payloads featuring `DIAG-SERVICE` / `DOP` / `COMPU-METHOD` / `DTC` exploration, offline UDS hex request/response/`0x7F NRC`/`0x59 DTC` decoding, dangling `ID-REF` & byte-overlap validation, semantic `Ctrl+D` revision diff, clean-room `C99` & `Python` UDS codegen, and deterministic `HmacSHA256` OEM NDA scrubbing across all JetBrains IDEs.**
 
