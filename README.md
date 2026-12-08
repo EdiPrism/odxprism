@@ -6,6 +6,21 @@
 
 **Deterministic, 100% offline / air-gapped automotive ECU diagnostics workbench for `ASAM ODX 2.2.0 / ISO 22901-1` (`.odx`, `.odx-d`, `.odx-c`, `.odx-cs`, `.odx-e`, `.odx-f`, `.odx-fd`, `.odx-m`, `.odx-v`), compressed `PDX` ZIP containers (`.pdx`), and `ISO 14229 UDS` hex payloads featuring `DIAG-SERVICE` / `DOP` / `COMPU-METHOD` / `DTC` exploration, offline UDS hex request/response/`0x7F NRC`/`0x59 DTC` decoding, dangling `ID-REF` & byte-overlap validation, semantic `Ctrl+D` revision diff, clean-room `C99` & `Python` UDS codegen, and deterministic `HmacSHA256` OEM NDA scrubbing across all JetBrains IDEs.**
 
+![OdxPrism Live IDE Walkthrough](./assets/odxprism-showcase.gif)
+
+---
+
+## Live JetBrains IDE Captures
+
+| Feature | Live Capture |
+| :--- | :--- |
+| **ASAM ODX / PDX Services, DOP Parameters & DTCs** | ![Services & Parameters](./assets/01-odx-services-params-and-dtcs.png) |
+| **Offline Dangling `ID-REF` & Bit-Overlap Validator** | ![ODX Validator](./assets/02-odx-idref-and-bit-overlap-validator.png) |
+| **Offline `ISO 14229 UDS` Hex / `0x7F NRC` / `0x59 DTC` Decoder** | ![UDS Hex Decoder](./assets/03-uds-hex-nrc-and-dtc-decoder.png) |
+| **Semantic ODX Revision Diff (`Ctrl+D`)** | ![Semantic ODX Diff](./assets/04-semantic-odx-revision-diff-ctrl-d.png) |
+| **Offline `C99 (.h)` & `Python (.py)` UDS Codegen** | ![C99 / Python UDS Codegen](./assets/05-c99-python-uds-codegen.png) |
+| **Deterministic `HmacSHA256` OEM NDA Scrubber (`Alt+Shift+R`)** | ![OEM NDA Scrubber](./assets/06-oem-nda-scrubber.png) |
+
 ---
 
 ## Free Tier vs. `[Pro]` Feature Matrix
